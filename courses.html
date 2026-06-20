@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | Dv Power</title>
+
+  <!-- Applies the saved theme/language before the stylesheet paints, so
+       returning visitors never see a flash of the wrong mode/language. -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("dvpower-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+        if (localStorage.getItem("dvpower-lang") === "ar") {
+          document.documentElement.classList.add("lang-ar");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ⏳ PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-content">
+      <span class="preloader-logo">DV <span class="accent">Power</span></span>
+      <div class="preloader-track"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <div class="app-wrapper">
+
+    <!-- 🔝 TOP NAV -->
+    <nav class="card top-nav">
+      <div class="logo">Dv</div>
+
+      <div class="nav-controls">
+        <button class="icon-btn" id="themeToggle">🌙</button>
+        <button class="lang-btn" id="langToggle">AR</button>
+      </div>
+    </nav>
+
+    <main id="main">
+      <!-- 🎓 COURSE HERO -->
+      <section class="card course-hero">
+
+        <!-- VIDEO -->
+        <div class="course-video reveal">
+          <iframe src="" alt="لسا منزلش"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <!-- INFO -->
+        <div class="course-info reveal">
+          <h1>تعلم تطوير الألعاب ثنائية الأبعاد!</h1>
+          <p>
+            اتعلم أساسيات إنشاء ألعاب المنصات ثنائية الأبعاد باستخدام
+            <b>جودوت 4</b> بالعربية.
+          </p>
+          <a href="#" class="enroll-btn">سجل الان في الدورة</a>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- 🔽 BOTTOM NAV -->
+    <nav class="bottom-nav card">
+      <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="courses.html" data-en="Courses" data-ar="الدورات">Courses</a>
+      <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="contact.html" data-en="Contact" data-ar="التواصل">Contact</a>
+    </nav>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

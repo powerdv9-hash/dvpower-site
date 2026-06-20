@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - DV Power</title>
+
+  <!-- Applies the saved theme/language before the stylesheet paints, so
+       returning visitors never see a flash of the wrong mode/language. -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("dvpower-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+        if (localStorage.getItem("dvpower-lang") === "ar") {
+          document.documentElement.classList.add("lang-ar");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ⏳ PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-content">
+    <span class="preloader-logo">DV <span class="accent">Power</span></span>
+    <div class="preloader-track"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<div class="app-wrapper">
+
+  <!-- 🔝 TOP NAV -->
+  <nav class="top-nav card">
+    <div class="logo">DV</div>
+
+    <div class="nav-controls">
+      <button id="themeToggle" class="icon-btn">🌙</button>
+      <button id="langToggle" class="lang-btn">AR</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- MAIN CONTENT -->
+    <section class="card contact-page">
+
+      <section class="channels">
+
+        <!-- CHANNEL 1 -->
+        <div class="channel-card reveal">
+
+          <a href="https://youtube.com/@dv_power?si=zpRD_nNk6R9LsIyB"
+             target="_blank">
+            <img src="images/Bersonal.jpeg" class="avatar" alt="DV Power">
+          </a>
+
+          <h2>Dv Power</h2>
+          <p>ALL ABOUT PROGRAMMING</p>
+
+          <h3>TOP VIDEOS</h3>
+
+          <div class="videos">
+
+            <a href="https://youtu.be/312GpfJXnFU?si=TeNcvWDwa6CPkfZT"
+               target="_blank">
+              <img src="images/bg2.jpg" alt="">
+            </a>
+
+            <a href="https://youtu.be/3bWu97f6r_A?si=ku1c338RDqZQNHh6"
+               target="_blank">
+              <img src="images/bg1.jpg" alt="">
+            </a>
+
+            <a href="https://youtu.be/0WU3_CDURmE?si=Auc1IKrFp-vVnxZP"
+               target="_blank">
+              <img src="images/bg3.jpg" alt="">
+            </a>
+
+          </div>
+        </div>
+
+        <!-- CHANNEL 2 -->
+        <div class="channel-card reveal">
+
+          <a href="https://youtube.com/@Dv"
+             target="_blank">
+            <img src="images/Dv.png" class="avatar" alt="Dv">
+          </a>
+
+          <h2>Dv</h2>
+          <p>ALL ABOUT GAME DEVELOPMENT</p>
+
+          <h3>TOP VIDEOS</h3>
+
+          <div class="videos">
+
+            <a href="https://youtu.be/video4" target="_blank">
+              <img src="images/v4.jpg" alt="">
+            </a>
+
+            <a href="https://youtu.be/video5" target="_blank">
+              <img src="images/v5.jpg" alt="">
+            </a>
+
+            <a href="https://youtu.be/video6" target="_blank">
+              <img src="images/v6.jpg" alt="">
+            </a>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SOCIAL MEDIA -->
+      <section class="social reveal">
+
+        <h3>OTHER SOCIAL MEDIA :</h3>
+
+        <div class="icons">
+
+          <a href="https://tiktok.com" target="_blank">
+            <i class="fab fa-tiktok"></i>
+          </a>
+
+          <a href="https://instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="https://linkedin.com" target="_blank">
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a href="https://www.facebook.com/xremox.bos?locale=ar_AR"
+             target="_blank">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+        </div>
+
+      </section>
+
+    </section>
+  </main>
+
+  <!-- 🔽 BOTTOM NAV -->
+  <nav class="bottom-nav card">
+    <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="courses.html" data-en="Courses" data-ar="الدورات">Courses</a>
+    <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+    <a href="contact.html" data-en="Contact" data-ar="التواصل">Contact</a>
+  </nav>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

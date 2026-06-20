@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - Dv Power</title>
+
+  <!-- Applies the saved theme/language before the stylesheet paints, so
+       returning visitors never see a flash of the wrong mode/language. -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("dvpower-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+        if (localStorage.getItem("dvpower-lang") === "ar") {
+          document.documentElement.classList.add("lang-ar");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ⏳ PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-content">
+    <span class="preloader-logo">DV <span class="accent">Power</span></span>
+    <div class="preloader-track"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<div class="app-wrapper">
+
+  <!-- 🔝 TOP NAV (ثابتة) -->
+  <nav class="top-nav card">
+    <div class="logo">Dv</div>
+    <div class="nav-controls">
+      <button id="themeToggle" class="icon-btn">🌙</button>
+      <button id="langToggle" class="lang-btn">AR</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- 🧠 PROJECTS SECTION -->
+    <section class="projects card">
+
+      <h1 class="projects-title reveal">Explore My Projects</h1>
+      <h2 class="projects-sub reveal">Wepsite , Games , App</h2>
+      <p class="projects-desc reveal">Use the tags below to quickly filter the projects.</p>
+
+      <div class="filters reveal" align="center">
+        <button class="filter active">All</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- 10 PROJECT CARDS -->
+        <a href="https://math-tutor-pro--powerdv9.replit.app" target="_blank" class="project-card reveal">
+          <img src="images/img1.jpg" class="project-img" alt="موقع شخصي لمدرس">
+
+          <div class="project-info">
+           <span>Website</span>
+           <h3>موقع شخصي لمدرس</h3>
+            <p>موقع احترافي لعرض الدروس والخدمات التعليمية.</p>
+         </div>
+        </a>
+        <!--2-->
+        <a href="https://github.com/Zaidprogrammer334/Tawbeh_Public" target="_blank" class="project-card reveal">
+          <img src="images/img2.jpg" class="project-img" alt="موقع توبتي">
+
+          <div class="project-info">
+           <span>Website</span>
+           <h3>موقع توبتي </h3>
+            <p>موقع للمناهج الدينية (مساعد)</p>
+         </div>
+        </a>
+        <!--3-->
+        <a href="https://oasis-cafe-design--abdokarem616254.replit.app" target="_blank" class="project-card reveal">
+          <img src="images/img3.jpg" class="project-img" alt="موقع لكافيه">
+
+          <div class="project-info">
+           <span>Website</span>
+           <h3>موقع لكافيه</h3>
+            <p>موقع لكافيه الواحة اهم كافيهات الزمالك</p>
+         </div>
+        </a>
+        <!--4-->
+        <a href="https://abdocorv.github.io/luuma/" target="_blank" class="project-card reveal">
+          <img src="images/img4.jpg" class="project-img" alt="موقع مطعم">
+
+          <div class="project-info">
+           <span>Website</span>
+           <h3>موقع مطعم</h3>
+            <p>موقع لمطعم لوما طعم متخصص في الزمالك ب بمنظر رائع</p>
+         </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 🔽 BOTTOM NAV -->
+  <nav class="bottom-nav card">
+    <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="courses.html" data-en="Courses" data-ar="الدورات">Courses</a>
+    <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+    <a href="contact.html" data-en="Contact" data-ar="التواصل">Contact</a>
+  </nav>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dv Power - Portfolio</title>
+
+  <!-- Applies the saved theme/language before the stylesheet paints, so
+       returning visitors never see a flash of the wrong mode/language. -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("dvpower-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+        if (localStorage.getItem("dvpower-lang") === "ar") {
+          document.documentElement.classList.add("lang-ar");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ⏳ PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-content">
+      <span class="preloader-logo">DV <span class="accent">Power</span></span>
+      <div class="preloader-track"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <div class="app-wrapper">
+
+    <!-- 🔝 TOP NAV -->
+    <nav class="top-nav card">
+      <div class="logo">DV</div>
+
+      <div class="nav-controls">
+        <button id="themeToggle" class="icon-btn">🌙</button>
+        <button id="langToggle" class="lang-btn">AR</button>
+      </div>
+    </nav>
+
+    <main id="main">
+      <!-- 🏠 HERO -->
+      <section class="hero card">
+        <div class="hero-text">
+          <h2 data-en="Hello My Name Is" data-ar="مرحبًا، اسمي">Hello My Name Is</h2>
+          <h1>Dv Power</h1>
+
+          <p data-en="Game Developer | Programmer | Content Creator"
+             data-ar="مطور ألعاب | مبرمج | صانع محتوى">
+            Game Developer | Programmer | Content Creator
+          </p>
+
+          <div class="buttons">
+            <a href="projects.html" class="primary-btn"
+               data-en="Explore My Projects" data-ar="استكشف مشاريعي">
+              Explore My Projects
+            </a>
+
+            <a href="courses.html" class="secondary-btn"
+               data-en="Courses" data-ar="الدورات">
+              Courses
+            </a>
+          </div>
+        </div>
+
+       <div class="hero-image">
+          <div class="image-placeholder">
+          <img src="images/Bersonal.jpeg" alt="img nor found">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 🔽 BOTTOM NAV -->
+    <nav class="bottom-nav card">
+      <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="courses.html" data-en="Courses" data-ar="الدورات">Courses</a>
+      <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="contact.html" data-en="Contact" data-ar="التواصل">Contact</a>
+    </nav>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
